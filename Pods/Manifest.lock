@@ -1,0 +1,16 @@
+PODS:
+  - FBAudienceNetwork (6.21.1)
+
+DEPENDENCIES:
+  - FBAudienceNetwork
+
+SPEC REPOS:
+  trunk:
+    - FBAudienceNetwork
+
+SPEC CHECKSUMS:
+  FBAudienceNetwork: 85d18a65c9e35bc426bd4664cf3ae2a1172d7b60
+
+PODFILE CHECKSUM: 71dfa18809638d690523f24f3f70f8fc158bbb06
+
+COCOAPODS: 1.16.2

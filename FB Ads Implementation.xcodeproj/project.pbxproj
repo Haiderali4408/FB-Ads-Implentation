@@ -6,6 +6,12 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		4D501CFD3A9156EFD2319F1D /* Pods_FB_Ads_Implementation_FB_Ads_ImplementationUITests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1E07896AC204787A15D3728C /* Pods_FB_Ads_Implementation_FB_Ads_ImplementationUITests.framework */; };
+		624651192BE1B3FC21B1EA5F /* Pods_FB_Ads_ImplementationTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 16A82B35A3B3BC178596394D /* Pods_FB_Ads_ImplementationTests.framework */; };
+		AA75E223432C9D87A6E09EAB /* Pods_FB_Ads_Implementation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F5DA66C3548AE11FBF52EF29 /* Pods_FB_Ads_Implementation.framework */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		978444512F949A58004BD35C /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -24,9 +30,18 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		16A82B35A3B3BC178596394D /* Pods_FB_Ads_ImplementationTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_FB_Ads_ImplementationTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		1E07896AC204787A15D3728C /* Pods_FB_Ads_Implementation_FB_Ads_ImplementationUITests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_FB_Ads_Implementation_FB_Ads_ImplementationUITests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		3901587E696ED3B243006B34 /* Pods-FB Ads Implementation.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-FB Ads Implementation.debug.xcconfig"; path = "Target Support Files/Pods-FB Ads Implementation/Pods-FB Ads Implementation.debug.xcconfig"; sourceTree = "<group>"; };
+		6D84E0EF92BC705ACCA58CE1 /* Pods-FB Ads Implementation-FB Ads ImplementationUITests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-FB Ads Implementation-FB Ads ImplementationUITests.release.xcconfig"; path = "Target Support Files/Pods-FB Ads Implementation-FB Ads ImplementationUITests/Pods-FB Ads Implementation-FB Ads ImplementationUITests.release.xcconfig"; sourceTree = "<group>"; };
 		978444432F949A55004BD35C /* FB Ads Implementation.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "FB Ads Implementation.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		978444502F949A58004BD35C /* FB Ads ImplementationTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "FB Ads ImplementationTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 		9784445A2F949A58004BD35C /* FB Ads ImplementationUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "FB Ads ImplementationUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		DA34CBE2C839C00422F4B644 /* Pods-FB Ads Implementation.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-FB Ads Implementation.release.xcconfig"; path = "Target Support Files/Pods-FB Ads Implementation/Pods-FB Ads Implementation.release.xcconfig"; sourceTree = "<group>"; };
+		DD1E8F6748FD441CFB587240 /* Pods-FB Ads ImplementationTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-FB Ads ImplementationTests.debug.xcconfig"; path = "Target Support Files/Pods-FB Ads ImplementationTests/Pods-FB Ads ImplementationTests.debug.xcconfig"; sourceTree = "<group>"; };
+		E717AC67D9CC2D80F42FAD85 /* Pods-FB Ads Implementation-FB Ads ImplementationUITests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-FB Ads Implementation-FB Ads ImplementationUITests.debug.xcconfig"; path = "Target Support Files/Pods-FB Ads Implementation-FB Ads ImplementationUITests/Pods-FB Ads Implementation-FB Ads ImplementationUITests.debug.xcconfig"; sourceTree = "<group>"; };
+		F5DA66C3548AE11FBF52EF29 /* Pods_FB_Ads_Implementation.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_FB_Ads_Implementation.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		FF3157E2A1BFFAAE481EB8D6 /* Pods-FB Ads ImplementationTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-FB Ads ImplementationTests.release.xcconfig"; path = "Target Support Files/Pods-FB Ads ImplementationTests/Pods-FB Ads ImplementationTests.release.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -52,6 +67,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				AA75E223432C9D87A6E09EAB /* Pods_FB_Ads_Implementation.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -59,6 +75,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				624651192BE1B3FC21B1EA5F /* Pods_FB_Ads_ImplementationTests.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -66,12 +83,36 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				4D501CFD3A9156EFD2319F1D /* Pods_FB_Ads_Implementation_FB_Ads_ImplementationUITests.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		25B1E145A8FD51F99A776559 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				3901587E696ED3B243006B34 /* Pods-FB Ads Implementation.debug.xcconfig */,
+				DA34CBE2C839C00422F4B644 /* Pods-FB Ads Implementation.release.xcconfig */,
+				E717AC67D9CC2D80F42FAD85 /* Pods-FB Ads Implementation-FB Ads ImplementationUITests.debug.xcconfig */,
+				6D84E0EF92BC705ACCA58CE1 /* Pods-FB Ads Implementation-FB Ads ImplementationUITests.release.xcconfig */,
+				DD1E8F6748FD441CFB587240 /* Pods-FB Ads ImplementationTests.debug.xcconfig */,
+				FF3157E2A1BFFAAE481EB8D6 /* Pods-FB Ads ImplementationTests.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		4DA0751D89FDC105FB278A6F /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				F5DA66C3548AE11FBF52EF29 /* Pods_FB_Ads_Implementation.framework */,
+				1E07896AC204787A15D3728C /* Pods_FB_Ads_Implementation_FB_Ads_ImplementationUITests.framework */,
+				16A82B35A3B3BC178596394D /* Pods_FB_Ads_ImplementationTests.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 		9784443A2F949A55004BD35C = {
 			isa = PBXGroup;
 			children = (
@@ -79,6 +120,8 @@
 				978444532F949A58004BD35C /* FB Ads ImplementationTests */,
 				9784445D2F949A58004BD35C /* FB Ads ImplementationUITests */,
 				978444442F949A55004BD35C /* Products */,
+				25B1E145A8FD51F99A776559 /* Pods */,
+				4DA0751D89FDC105FB278A6F /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -99,9 +142,12 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 978444642F949A58004BD35C /* Build configuration list for PBXNativeTarget "FB Ads Implementation" */;
 			buildPhases = (
+				8200D4DCDC0B6952AEA80C64 /* [CP] Check Pods Manifest.lock */,
 				9784443F2F949A55004BD35C /* Sources */,
 				978444402F949A55004BD35C /* Frameworks */,
 				978444412F949A55004BD35C /* Resources */,
+				933345F432C35CB0640840F6 /* [CP] Embed Pods Frameworks */,
+				6D8A26CB45E1B8355174B07E /* [CP] Copy Pods Resources */,
 			);
 			buildRules = (
 			);
@@ -111,8 +157,6 @@
 				978444452F949A55004BD35C /* FB Ads Implementation */,
 			);
 			name = "FB Ads Implementation";
-			packageProductDependencies = (
-			);
 			productName = "FB Ads Implementation";
 			productReference = 978444432F949A55004BD35C /* FB Ads Implementation.app */;
 			productType = "com.apple.product-type.application";
@@ -121,6 +165,7 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 978444672F949A58004BD35C /* Build configuration list for PBXNativeTarget "FB Ads ImplementationTests" */;
 			buildPhases = (
+				857ED7DA247FCD5516E5E114 /* [CP] Check Pods Manifest.lock */,
 				9784444C2F949A58004BD35C /* Sources */,
 				9784444D2F949A58004BD35C /* Frameworks */,
 				9784444E2F949A58004BD35C /* Resources */,
@@ -134,8 +179,6 @@
 				978444532F949A58004BD35C /* FB Ads ImplementationTests */,
 			);
 			name = "FB Ads ImplementationTests";
-			packageProductDependencies = (
-			);
 			productName = "FB Ads ImplementationTests";
 			productReference = 978444502F949A58004BD35C /* FB Ads ImplementationTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
@@ -144,9 +187,12 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 9784446A2F949A58004BD35C /* Build configuration list for PBXNativeTarget "FB Ads ImplementationUITests" */;
 			buildPhases = (
+				97FF0F6D90697D89C8618924 /* [CP] Check Pods Manifest.lock */,
 				978444562F949A58004BD35C /* Sources */,
 				978444572F949A58004BD35C /* Frameworks */,
 				978444582F949A58004BD35C /* Resources */,
+				F825A8BD3490BB60EC95B45F /* [CP] Embed Pods Frameworks */,
+				2526B1FDD56442D7EBC30AA2 /* [CP] Copy Pods Resources */,
 			);
 			buildRules = (
 			);
@@ -157,8 +203,6 @@
 				9784445D2F949A58004BD35C /* FB Ads ImplementationUITests */,
 			);
 			name = "FB Ads ImplementationUITests";
-			packageProductDependencies = (
-			);
 			productName = "FB Ads ImplementationUITests";
 			productReference = 9784445A2F949A58004BD35C /* FB Ads ImplementationUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
@@ -230,6 +274,159 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		2526B1FDD56442D7EBC30AA2 /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-FB Ads Implementation-FB Ads ImplementationUITests/Pods-FB Ads Implementation-FB Ads ImplementationUITests-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Copy Pods Resources";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-FB Ads Implementation-FB Ads ImplementationUITests/Pods-FB Ads Implementation-FB Ads ImplementationUITests-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-FB Ads Implementation-FB Ads ImplementationUITests/Pods-FB Ads Implementation-FB Ads ImplementationUITests-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		6D8A26CB45E1B8355174B07E /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-FB Ads Implementation/Pods-FB Ads Implementation-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Copy Pods Resources";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-FB Ads Implementation/Pods-FB Ads Implementation-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-FB Ads Implementation/Pods-FB Ads Implementation-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		8200D4DCDC0B6952AEA80C64 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-FB Ads Implementation-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		857ED7DA247FCD5516E5E114 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-FB Ads ImplementationTests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		933345F432C35CB0640840F6 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-FB Ads Implementation/Pods-FB Ads Implementation-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-FB Ads Implementation/Pods-FB Ads Implementation-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-FB Ads Implementation/Pods-FB Ads Implementation-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		97FF0F6D90697D89C8618924 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-FB Ads Implementation-FB Ads ImplementationUITests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		F825A8BD3490BB60EC95B45F /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-FB Ads Implementation-FB Ads ImplementationUITests/Pods-FB Ads Implementation-FB Ads ImplementationUITests-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-FB Ads Implementation-FB Ads ImplementationUITests/Pods-FB Ads Implementation-FB Ads ImplementationUITests-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-FB Ads Implementation-FB Ads ImplementationUITests/Pods-FB Ads Implementation-FB Ads ImplementationUITests-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		9784443F2F949A55004BD35C /* Sources */ = {
@@ -392,6 +589,7 @@
 		};
 		978444652F949A58004BD35C /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3901587E696ED3B243006B34 /* Pods-FB Ads Implementation.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -399,6 +597,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = SUT78P9L24;
 				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -424,6 +623,7 @@
 		};
 		978444662F949A58004BD35C /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = DA34CBE2C839C00422F4B644 /* Pods-FB Ads Implementation.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -431,6 +631,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = SUT78P9L24;
 				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -456,6 +657,7 @@
 		};
 		978444682F949A58004BD35C /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = DD1E8F6748FD441CFB587240 /* Pods-FB Ads ImplementationTests.debug.xcconfig */;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
@@ -478,6 +680,7 @@
 		};
 		978444692F949A58004BD35C /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = FF3157E2A1BFFAAE481EB8D6 /* Pods-FB Ads ImplementationTests.release.xcconfig */;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
@@ -500,6 +703,7 @@
 		};
 		9784446B2F949A58004BD35C /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = E717AC67D9CC2D80F42FAD85 /* Pods-FB Ads Implementation-FB Ads ImplementationUITests.debug.xcconfig */;
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
@@ -520,6 +724,7 @@
 		};
 		9784446C2F949A58004BD35C /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 6D84E0EF92BC705ACCA58CE1 /* Pods-FB Ads Implementation-FB Ads ImplementationUITests.release.xcconfig */;
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;

@@ -11,7 +11,8 @@ import SwiftUI
 struct FB_Ads_ImplementationApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            SplashView()
         }
     }
 }
+

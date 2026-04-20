@@ -1,0 +1,6 @@
+framework module Pods_FB_Ads_Implementation_FB_Ads_ImplementationUITests {
+  umbrella header "Pods-FB Ads Implementation-FB Ads ImplementationUITests-umbrella.h"
+
+  export *
+  module * { export * }
+}
